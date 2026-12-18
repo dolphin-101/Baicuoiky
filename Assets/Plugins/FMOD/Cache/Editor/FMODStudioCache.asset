@@ -1,0 +1,391 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9023243354375007330
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: snapshot:/OptionLowpass
+  m_EditorClassIdentifier: 
+  Path: snapshot:/OptionLowpass
+  Guid:
+    Data1: -408223423
+    Data2: 1298443892
+    Data3: -1247680887
+    Data4: 402652641
+  Banks:
+  - {fileID: -5014518405294963854}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &-6602656031929917510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/sfx/selectchap
+  m_EditorClassIdentifier: 
+  Path: event:/sfx/selectchap
+  Guid:
+    Data1: -924384069
+    Data2: 1260907364
+    Data3: -511350107
+    Data4: 1696769651
+  Banks:
+  - {fileID: -5014518405294963854}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 744
+--- !u!114 &-5014518405294963854
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: "../../l\u1EADp tr\xECnh \xE2m thanh/fmod/PAWPATH/FAWPATH/Build/Desktop/Master.bank"
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639324329508048477
+  FileSizes:
+  - Name: Desktop
+    Value: 2465888
+  Exists: 1
+--- !u!114 &-4606767728062099207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/sfx/buttonclick
+  m_EditorClassIdentifier: 
+  Path: event:/sfx/buttonclick
+  Guid:
+    Data1: 650762563
+    Data2: 1196347255
+    Data3: 623418291
+    Data4: -1813849763
+  Banks:
+  - {fileID: -5014518405294963854}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 500
+--- !u!114 &-3664488855642214711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/music/backgroundhome
+  m_EditorClassIdentifier: 
+  Path: event:/music/backgroundhome
+  Guid:
+    Data1: -1828318080
+    Data2: 1288550766
+    Data3: -608124489
+    Data4: 167019793
+  Banks:
+  - {fileID: -5014518405294963854}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 32052
+--- !u!114 &-3545652015857552140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/sfx/selectlevel
+  m_EditorClassIdentifier: 
+  Path: event:/sfx/selectlevel
+  Guid:
+    Data1: -357906511
+    Data2: 1238006081
+    Data3: 714957444
+    Data4: 707801096
+  Banks:
+  - {fileID: -5014518405294963854}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 392
+--- !u!114 &-878134503230015907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/music/backgroundgameplay
+  m_EditorClassIdentifier: 
+  Path: event:/music/backgroundgameplay
+  Guid:
+    Data1: -1118837609
+    Data2: 1154413271
+    Data3: 937301173
+    Data4: -554522741
+  Banks:
+  - {fileID: -5014518405294963854}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 6495923023879997032}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 148323
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: 
+  EditorBanks:
+  - {fileID: 2691542948474756738}
+  - {fileID: -5014518405294963854}
+  EditorEvents:
+  - {fileID: -4606767728062099207}
+  - {fileID: 3285442234596738956}
+  - {fileID: -3664488855642214711}
+  - {fileID: 3918243090486899978}
+  - {fileID: -878134503230015907}
+  - {fileID: -3545652015857552140}
+  - {fileID: -6602656031929917510}
+  - {fileID: 6670089368500038389}
+  - {fileID: 3086104369920528815}
+  - {fileID: -9023243354375007330}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: -5014518405294963854}
+  StringsBanks:
+  - {fileID: 2691542948474756738}
+  cacheVersion: 131860
+  cacheTime: 639324329508059833
+  SerializableEventsDict:
+  - key: event:/sfx/buttonclick
+    index: 0
+  - key: event:/sfx/win
+    index: 1
+  - key: event:/music/backgroundhome
+    index: 2
+  - key: event:/sfx/placeboard
+    index: 3
+  - key: event:/music/backgroundgameplay
+    index: 4
+  - key: event:/sfx/selectlevel
+    index: 5
+  - key: event:/sfx/selectchap
+    index: 6
+  - key: event:/sfx/catrotate
+    index: 7
+  - key: event:/sfx/cattouch
+    index: 8
+  - key: snapshot:/OptionLowpass
+    index: 9
+--- !u!114 &2691542948474756738
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: "../../l\u1EADp tr\xECnh \xE2m thanh/fmod/PAWPATH/FAWPATH/Build/Desktop/Master.strings.bank"
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639324329508059833
+  FileSizes:
+  - Name: Desktop
+    Value: 1332
+  Exists: 1
+--- !u!114 &3086104369920528815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/sfx/cattouch
+  m_EditorClassIdentifier: 
+  Path: event:/sfx/cattouch
+  Guid:
+    Data1: 1498395647
+    Data2: 1117345914
+    Data3: -1710871115
+    Data4: 1755063391
+  Banks:
+  - {fileID: -5014518405294963854}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &3285442234596738956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/sfx/win
+  m_EditorClassIdentifier: 
+  Path: event:/sfx/win
+  Guid:
+    Data1: 1737736794
+    Data2: 1165276793
+    Data3: -2139821643
+    Data4: -1867731019
+  Banks:
+  - {fileID: -5014518405294963854}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1397
+--- !u!114 &3918243090486899978
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/sfx/placeboard
+  m_EditorClassIdentifier: 
+  Path: event:/sfx/placeboard
+  Guid:
+    Data1: 58596495
+    Data2: 1301562917
+    Data3: -2126008673
+    Data4: -704944288
+  Banks:
+  - {fileID: -5014518405294963854}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 413
+--- !u!114 &6495923023879997032
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/backgroundgameplay/PathProgress
+  m_EditorClassIdentifier: 
+  Name: PathProgress
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 3635981696
+    data2: 2131726159
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &6670089368500038389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/sfx/catrotate
+  m_EditorClassIdentifier: 
+  Path: event:/sfx/catrotate
+  Guid:
+    Data1: 233476330
+    Data2: 1328099916
+    Data3: -1096660559
+    Data4: 410057820
+  Banks:
+  - {fileID: -5014518405294963854}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
